@@ -33,6 +33,12 @@ import com.example.demo.service.SignupService;
 @Controller
 @SessionAttributes(types=RegisterForm.class)
 public class UserController {
+
+	//リモート編集テスト
+	///
+	///
+	///
+	///
 	
 	/**
 	 *  オブジェクトをHTTPセッションに追加する
@@ -110,3 +116,4 @@ public class UserController {
 	  **/
 	 
 }
+
